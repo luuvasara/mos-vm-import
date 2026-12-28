@@ -322,13 +322,13 @@ func TestHostileFiles(t *testing.T) {
 	l := newLab(t)
 	ok := domainXML("a", idBios, "q35", "", "")
 	for part, body := range map[string]string{
-		"larger than":          ok + strings.Repeat(" ", MaxDefinition),
-		"nested deeper":        "<domain type='kvm'>" + strings.Repeat("<a>", 80) + strings.Repeat("</a>", 80) + "</domain>",
-		"invalid character":    strings.Replace(ok, "<name>a</name>", "<name>&ext;</name>", 1),
-		"more than one name":   strings.Replace(ok, "<name>a</name>", "<name>a</name><name>b</name>", 1),
+		"larger than":            ok + strings.Repeat(" ", MaxDefinition),
+		"nested deeper":          "<domain type='kvm'>" + strings.Repeat("<a>", 80) + strings.Repeat("</a>", 80) + "</domain>",
+		"invalid character":      strings.Replace(ok, "<name>a</name>", "<name>&ext;</name>", 1),
+		"more than one name":     strings.Replace(ok, "<name>a</name>", "<name>a</name><name>b</name>", 1),
 		"more than one os/nvram": strings.Replace(ok, "<os>", "<os><nvram>a</nvram><nvram>b</nvram>", 1),
-		"kind xen":             strings.Replace(ok, "type='kvm'", "type='xen'", 1),
-		"processor kind":       strings.Replace(ok, "arch='x86_64'", "arch='aarch64'", 1),
+		"kind xen":               strings.Replace(ok, "type='kvm'", "type='xen'", 1),
+		"processor kind":         strings.Replace(ok, "arch='x86_64'", "arch='aarch64'", 1),
 	} {
 		l.put(l.src, "a.xml", body)
 		r := l.one(l.options())

@@ -41,7 +41,7 @@ export function facts(m) {
     ['Machine type', s.old_machine && s.old_machine !== s.machine ? `${s.old_machine} -> ${s.machine}` : s.machine, 'The hardware the guest sees, ex. pc-q35-9.2. A newer one may make Windows ask to be activated again.'],
     ['Firmware', s.firmware, 'BIOS or UEFI (the guest was installed for one of them and keeps it). The TPM build is for secure boot, ex. Windows 11.'],
     ['TPM', s.tpm ? 'yes, its state is copied' : 'no', 'A Trusted Platform Module holds keys, ex. for BitLocker. Without its old state Windows asks for the recovery key.'],
-    ['Memory and processors', `${m.memory_mib} MiB, ${s.cpus || '?'} virtual CPUs`, 'As on Unraid, ex. 8192 MiB and 4. Change it in MOS after the import if this server has less.'],
+    ['Memory and processors', `${m.memory_mib} MiB, ${s.cpus || 1} virtual CPUs`, 'As on Unraid, ex. 8192 MiB and 4. Change it in MOS after the import if this server has less.'],
     ['Disks', list(s.disks), 'Files and devices the machine uses, ex. /mnt/nvme/domains/win/vdisk1.img. They are used where they are: not copied, not changed by the import.'],
     ['Network', list(s.networks), 'ex. "bridge br0": the machine is on your network through MOS\'s bridge br0.'],
     ['Passthrough', list(s.passthrough), 'Cards and USB devices handed to the machine, ex. a graphics card. Addresses can differ on new hardware.'],
