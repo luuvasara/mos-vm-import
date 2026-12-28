@@ -1,0 +1,14 @@
+{
+  "name": "VM Import",
+  "description": "Imports Unraid virtual machines (libvirt, QEMU/KVM definitions) into MOS, to migrate a NAS or homelab server from Unraid.",
+  "category": ["Utilities"],
+  "repository": "https://github.com/luuvasara/mos-vm-import",
+  "driver": false,
+  "settings": true,
+  "icon": "",
+  "homepage": "https://github.com/luuvasara/mos-vm-import",
+  "support": "https://github.com/luuvasara/mos-vm-import/issues",
+  "author": "luuvasara",
+  "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/README.md",
+  "architecture": ["amd64"]
+}
