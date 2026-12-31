@@ -8,7 +8,9 @@ import config from './plugin.config.js';
 const manifest = () => ({
   name: 'mos-manifest',
   closeBundle() {
-    fs.writeFileSync(`dist/${config.name}/manifest.json`, `${JSON.stringify(config, null, 2)}\n`);
+    const listing = JSON.parse(fs.readFileSync(`../plugins/${config.name}.json`, 'utf8'));
+    const { homepage, support, donate, author } = listing;
+    fs.writeFileSync(`dist/${config.name}/manifest.json`, `${JSON.stringify({ ...config, author, homepage, support, donate }, null, 2)}\n`);
   },
 });
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Your settings stay when the plugin is installed over itself: the package no longer brings a settings file, the defaults are in the program.
+- The package takes its homepage, author and support link from the hub entry.
+
 ## 2026.1231.2
 
 - The Plugins page shows a picture for the plugin instead of a one-colour symbol.
