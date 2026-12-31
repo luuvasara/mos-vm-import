@@ -168,3 +168,8 @@ onMounted(() =>
   }),
 );
 </script>
+
+<style scoped>
+/* Text in a tinted box or chip: the tint, border and icon carry the colour, the words are read like any other. */
+:deep(.v-alert--variant-tonal .v-alert__content), :deep(.v-chip--variant-tonal .v-chip__content) { color: rgb(var(--v-theme-on-surface)); }
+</style>
