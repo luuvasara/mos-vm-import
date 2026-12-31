@@ -11,11 +11,11 @@
           <v-text-field
             v-model="form.source"
             label="libvirt.img or folder copied from Unraid"
-            placeholder="/mnt/disk1/unraid/libvirt.img"
+            placeholder="/mnt/POOL/appdata/unraid/libvirt.img"
             :error-messages="form.source && sourceError(form.source) ? [sourceError(form.source)] : []"
             density="comfortable"
           />
-          <Help text="A copy of libvirt.img (on Unraid usually /mnt/user/system/libvirt/libvirt.img, copy it while the VM service is off), or a copy of the folder inside it (/etc/libvirt), ex. /mnt/disk1/unraid/libvirt. It is only read." />
+          <Help text="A copy of libvirt.img (on Unraid usually /mnt/user/system/libvirt/libvirt.img, copy it while the VM service is off), or a copy of the folder inside it (/etc/libvirt), ex. /mnt/POOL/appdata/unraid/libvirt. It is only read." />
         </div>
         <div class="d-flex align-center ga-1">
           <v-switch v-model="form.drop_shares" label="Leave out shared folders that MOS cannot serve" color="primary" hide-details density="comfortable" />

@@ -11,8 +11,8 @@ export function cleaned(form) {
 
 export function sourceError(source) {
   const s = (source || '').trim();
-  if (!s) return 'Give the folder or libvirt.img, ex. /mnt/disk1/unraid/libvirt.img';
-  if (!s.startsWith('/')) return 'Start with /, ex. /mnt/disk1/unraid/libvirt.img';
+  if (!s) return 'Give the folder or libvirt.img, ex. /mnt/POOL/appdata/unraid/libvirt.img';
+  if (!s.startsWith('/')) return 'Start with /, ex. /mnt/POOL/appdata/unraid/libvirt.img';
   return '';
 }
 

@@ -11,7 +11,7 @@ To build the package yourself: `./build.sh` (needs git and Docker) writes `dist/
 ## Use
 
 1. In MOS, enable virtual machines (Settings, VM) with a folder on a pool.
-2. On Unraid, switch the VM service off and copy `libvirt.img` (usually `/mnt/user/system/libvirt/libvirt.img`) to the MOS server, ex. to `/mnt/disk1/unraid/libvirt.img`. A copy of the folder inside it works too.
+2. On Unraid, switch the VM service off and copy `libvirt.img` (usually `/mnt/user/system/libvirt/libvirt.img`) to the MOS server, ex. to `/mnt/POOL/appdata/unraid/libvirt.img`. A copy of the folder inside it works too.
 3. Open the plugin page, give the path and press "Look". Nothing is changed. Each machine is listed with its machine type, firmware, TPM, disks, network, passthrough and shared folders, what will be changed and why, and what you have to solve by hand.
 4. Set networks or changed folders if the page asks for it, and look again.
 5. Tick the machines and press "Import". Then check them in MOS and start them yourself.
@@ -48,6 +48,6 @@ Removing the plugin leaves the imported machines in place. Remove them on MOS's 
 
 ## Tested
 
-Tests with made-up definitions, without a MOS server. Not yet tried on MOS or with definitions from a real Unraid server.
+Tests with made-up definitions, without a MOS server. On 2026-12-31 the import was tried on a real MOS server with one Debian machine: it started, got its address and answered on SSH. Nothing more than that has been tried on MOS.
 
 GPL-2.0, see `LICENSE`.

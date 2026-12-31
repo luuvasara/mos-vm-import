@@ -89,7 +89,7 @@ func readSettings() (s settings, err error) {
 		}
 	}
 	if s.Source = strings.TrimSpace(s.Source); s.Source == "" {
-		return s, errors.New("no source set: give the folder or libvirt.img you copied from Unraid, ex. /mnt/disk1/unraid/libvirt.img")
+		return s, errors.New("no source set: give the folder or libvirt.img you copied from Unraid, ex. /mnt/POOL/appdata/unraid/libvirt.img")
 	}
 	return s, nil
 }

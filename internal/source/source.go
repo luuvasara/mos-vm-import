@@ -47,7 +47,7 @@ func openAt(dir *os.File, name string, flags int) (*os.File, error) {
 // Open opens a file or folder by its full path, through no link at all.
 func Open(path string) (*os.File, error) {
 	if !filepath.IsAbs(path) {
-		return nil, fmt.Errorf("%q is not a full path; give one that starts with /, ex. /mnt/disk1/libvirt.img", path)
+		return nil, fmt.Errorf("%q is not a full path; give one that starts with /, ex. /mnt/POOL/appdata/unraid/libvirt.img", path)
 	}
 	fd, err := syscall.Open("/", openFlags|syscall.O_DIRECTORY, 0)
 	if err != nil {
