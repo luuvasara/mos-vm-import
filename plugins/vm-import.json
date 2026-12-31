@@ -5,7 +5,7 @@
   "repository": "https://github.com/luuvasara/mos-vm-import",
   "driver": false,
   "settings": true,
-  "icon": "",
+  "icon": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/vm-import.png",
   "homepage": "https://github.com/luuvasara/mos-vm-import",
   "support": "https://github.com/luuvasara/mos-vm-import/issues",
   "author": "luuvasara",
