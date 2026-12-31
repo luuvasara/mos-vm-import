@@ -1,3 +1,5 @@
+<img src="images/vm-import.png" alt="VM Import icon" width="96" align="right">
+
 # mos-vm-import
 
 A plugin for [MOS](https://docs.mos-official.net/), the Modular Operating System for servers and homelabs. It helps you migrate a NAS (network-attached storage) from Unraid: it imports your virtual machines (VMs), that is their libvirt definitions for QEMU/KVM, from a copy of `libvirt.img` into MOS's form, including UEFI (OVMF) firmware settings and TPM state, ex. of a Windows 11 machine. Disk images are used where they are.
