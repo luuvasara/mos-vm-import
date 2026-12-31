@@ -4,6 +4,20 @@
 
 A plugin for [MOS](https://docs.mos-official.net/), the Modular Operating System for servers and homelabs. It helps you migrate a NAS (network-attached storage) from Unraid: it imports your virtual machines (VMs), that is their libvirt definitions for QEMU/KVM, from a copy of `libvirt.img` into MOS's form, including UEFI (OVMF) firmware settings and TPM state, ex. of a Windows 11 machine. Disk images are used where they are.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/screenshot-1-dark.png">
+  <img src="images/screenshot-1.png" alt="One Unraid virtual machine found: machine type, firmware, memory, disks and network, with what will be changed and what has to be checked">
+</picture>
+
+*Every machine is shown with what carries over and what does not, before it is imported.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/screenshot-2-dark.png">
+  <img src="images/screenshot-2.png" alt="For one machine: what stops the import, what to check by hand and what is changed, each with its reason">
+</picture>
+
+*What you have to solve by hand is listed before anything is changed.*
+
 ## Install
 
 Open Settings, System Configuration, MOS Hub Settings and add [mos-templates](https://github.com/luuvasara/mos-templates), the list of our plugins and app templates: `https://github.com/luuvasara/mos-templates`. Then install "VM Import" from the hub. MOS is not touched until you press Import.

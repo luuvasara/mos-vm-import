@@ -1,6 +1,6 @@
 {
   "name": "VM Import",
-  "description": "Imports Unraid virtual machines (libvirt, QEMU/KVM definitions) into MOS, to migrate a NAS or homelab server from Unraid.",
+  "description": "Brings Unraid virtual machines to MOS.\n\nThe definitions (libvirt, QEMU/KVM) are imported from a copy of libvirt.img, with UEFI settings and TPM state. Disk images are used where they are. Every change is shown before you import.\n\nGood for: migrating a NAS or homelab server from Unraid without rebuilding its VMs.\nNot needed if: you have no Unraid machines. PCI and USB passthrough is listed, not set up, and virtiofs shares do not work.\n\nNeeds: virtual machines enabled in MOS. Runs as root, never starts, replaces or changes an existing machine. Tried on one real server with one Debian machine.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-vm-import",
   "driver": false,
@@ -10,5 +10,9 @@
   "support": "https://github.com/luuvasara/mos-vm-import/issues",
   "author": "luuvasara",
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/README.md",
-  "architecture": ["amd64"]
+  "architecture": ["amd64"],
+  "screenshots": [
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-1-dark.png", "caption": "Every machine is shown with what carries over and what does not, before it is imported."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-2-dark.png", "caption": "What you have to solve by hand is listed before anything is changed."}
+  ]
 }
