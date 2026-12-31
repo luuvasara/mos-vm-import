@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2027.101.1
 
 - Your settings stay when the plugin is installed over itself: the package no longer brings a settings file, the defaults are in the program.
 - The package takes its homepage, author and support link from the hub entry.
