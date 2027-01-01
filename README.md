@@ -6,10 +6,10 @@ A plugin for [MOS](https://docs.mos-official.net/), the Modular Operating System
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/screenshot-1-dark.png">
-  <img src="images/screenshot-1.png" alt="One Unraid virtual machine found: machine type, firmware, memory, disks and network, with what will be changed and what has to be checked">
+  <img src="images/screenshot-1.png" alt="One Unraid virtual machine that cannot be imported yet: machine type, firmware, TPM, memory, disks, network, passthrough and shared folders">
 </picture>
 
-*Every machine is shown with what carries over and what does not, before it is imported.*
+*Every machine is shown with what was found, before it is imported.*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/screenshot-2-dark.png">

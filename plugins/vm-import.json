@@ -12,7 +12,7 @@
   "readme_url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/README.md",
   "architecture": ["amd64"],
   "screenshots": [
-    {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-1-dark.png", "caption": "Every machine is shown with what carries over and what does not, before it is imported."},
+    {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-1.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-1-dark.png", "caption": "Every machine is shown with what was found, before it is imported."},
     {"url": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-2.png", "dark": "https://raw.githubusercontent.com/luuvasara/mos-vm-import/main/images/screenshot-2-dark.png", "caption": "What you have to solve by hand is listed before anything is changed."}
   ]
 }
