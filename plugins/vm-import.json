@@ -1,6 +1,6 @@
 {
   "name": "VM Import",
-  "description": "Brings Unraid virtual machines to MOS.\n\nThe definitions (libvirt, QEMU/KVM) are imported from a copy of libvirt.img, with UEFI settings and TPM state. Disk images are used where they are. Every change is shown before you import.\n\nGood for: migrating a NAS or homelab server from Unraid without rebuilding its VMs.\nNot needed if: you have no Unraid machines. PCI and USB passthrough is listed, not set up, and virtiofs shares do not work.\n\nNeeds: virtual machines enabled in MOS. Runs as root, never starts, replaces or changes an existing machine. Tried on one real server with one Debian machine.",
+  "description": "Brings Unraid virtual machines to MOS.\n\nWhy: MOS does not read Unraid's libvirt.img. Each machine would have to be set up again by hand, and a Windows 11 machine without its old TPM state may ask for its recovery key.\n\nThe definitions (libvirt, QEMU/KVM) are imported from a copy of libvirt.img, with UEFI settings and TPM state. Disk images are used where they are. Every change is shown before you import.\n\nGood for: migrating a NAS or homelab server from Unraid without rebuilding its VMs.\nNot needed if: you have no Unraid machines. PCI and USB passthrough is listed, not set up, and virtiofs shares do not work.\n\nNeeds: virtual machines enabled in MOS. Runs as root, never starts, replaces or changes an existing machine. Tried on one real server with one Debian machine.",
   "category": ["Utilities"],
   "repository": "https://github.com/luuvasara/mos-vm-import",
   "driver": false,
